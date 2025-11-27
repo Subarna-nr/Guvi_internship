@@ -1,0 +1,43 @@
+/* General page styling */
+body {
+  background-color: #f8f9fa; /* light gray background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Centered headings */
+h1, h2 {
+  color: #343a40; /* dark gray */
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Form container */
+.container {
+  max-width: 800px;
+}
+
+/* Buttons */
+.btn {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Alerts spacing */
+.alert {
+  margin-top: 10px;
+}
+
+/* Profile page tweaks */
+#logoutBtn {
+  margin-top: 20px;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: #0d6efd; /* bootstrap primary */
+}
+
+a:hover {
+  text-decoration: underline;
+}
